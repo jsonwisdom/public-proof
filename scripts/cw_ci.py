@@ -96,6 +96,8 @@ def build():
     receipt = merkle_receipt(docs)
     (OUT / "proof").mkdir(exist_ok=True)
     (OUT / "proof/merkle-preview.json").write_bytes(canonical(receipt) + b"\n")
+    from bbp_social import build_campaigns
+    build_campaigns(ROOT, OUT)
     print("CI_FIRST_BUILD_PASS",receipt["root_sha256"],"unsigned; evidence HOLD")
     return docs
 
@@ -132,6 +134,8 @@ def selftest():
     assert hashlib.sha256(PREFIX + canonical({"state":"NY"})).digest() != hashlib.sha256(PREFIX + canonical({"state":"MN"})).digest()
     docs = verified_sources()
     assert len(docs) == 3
+    from bbp_social import selftest as social_selftest
+    social_selftest()
     print("CI_FIRST_SELFTEST_PASS", "SHA256, canonicalization, domain separation, 3 pinned sources")
 
 if __name__ == "__main__":

@@ -8,6 +8,7 @@ on:
       - "site/blackbarpress/**"
       - "proof/**"
       - "scripts/cw_ci.py"
+      - "scripts/bbp_social.py"
       - ".github/workflows/cw-ci-first.yml"
   pull_request:
     paths:
@@ -16,6 +17,7 @@ on:
       - "site/blackbarpress/**"
       - "proof/**"
       - "scripts/cw_ci.py"
+      - "scripts/bbp_social.py"
       - ".github/workflows/cw-ci-first.yml"
   schedule:
     - cron: "17 */6 * * *"
@@ -41,7 +43,10 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: cw-ci-first-preview
-          path: bbp-pages-output/proof/merkle-preview.json
+          path: |
+            bbp-pages-output/proof/merkle-preview.json
+            bbp-pages-output/campaigns/**/index.html
+            bbp-pages-output/campaigns/**/card.png
           if-no-files-found: error
           retention-days: 30
   live-byte-parity:
