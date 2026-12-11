@@ -8,6 +8,7 @@ on:
       - "site/blackbarpress/**"
       - "proof/**"
       - "scripts/cw_ci.py"
+      - "scripts/bbp_social.py"
       - ".github/workflows/cw-ci-first.yml"
   pull_request:
     paths:
@@ -16,6 +17,7 @@ on:
       - "site/blackbarpress/**"
       - "proof/**"
       - "scripts/cw_ci.py"
+      - "scripts/bbp_social.py"
       - ".github/workflows/cw-ci-first.yml"
   schedule:
     - cron: "17 */6 * * *"
