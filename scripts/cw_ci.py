@@ -93,6 +93,22 @@ def build():
     shutil.copyfile(legacy, target / legacy.name)
     shutil.copyfile(ROOT / "audits/ny/ny-sadc-oversight-2026.html",
                     target / "ny-sadc-oversight-2026.html")
+    daily_source = ROOT / "site/blackbarpress/updates/2026-12-12.html"
+    if not daily_source.is_file():
+        fail("Daily update source missing")
+    daily_dest = OUT / "updates/2026-12-12/index.html"
+    daily_dest.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(daily_source, daily_dest)
+    daily_sha256 = sha(daily_source.read_bytes())
+    if daily_sha256 != sha(daily_dest.read_bytes()):
+        fail("Daily update byte-parity failure")
+    daily_manifest = {"schema":"CW-HEX64-DAILY-v0.1","date":"2026-12-12",
+                      "source_path":"site/blackbarpress/updates/2026-12-12.html",
+                      "public_path":"/updates/2026-12-12/",
+                      "sha256":daily_sha256,"authority":False,
+                      "signature_status":"UNSIGNED_HOLD","public_pii":False}
+    (OUT / "proof").mkdir(exist_ok=True)
+    (OUT / "proof/daily-update-2026-12-12.json").write_bytes(canonical(daily_manifest) + b"\n")
     receipt = merkle_receipt(docs)
     (OUT / "proof").mkdir(exist_ok=True)
     (OUT / "proof/merkle-preview.json").write_bytes(canonical(receipt) + b"\n")
