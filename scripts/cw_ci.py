@@ -112,6 +112,8 @@ def build():
     receipt = merkle_receipt(docs)
     (OUT / "proof").mkdir(exist_ok=True)
     (OUT / "proof/merkle-preview.json").write_bytes(canonical(receipt) + b"\n")
+    from cw_press_publish import build_press_runs
+    build_press_runs(ROOT, OUT)
     print("CI_FIRST_BUILD_PASS",receipt["root_sha256"],"unsigned; evidence HOLD")
     return docs
 
