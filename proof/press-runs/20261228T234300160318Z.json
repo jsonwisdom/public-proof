@@ -1,0 +1,27 @@
+{
+  "authority": false,
+  "black_bar": {
+    "model": "llama3.2:3b",
+    "question_sha256": "c0c69a85c70b2a0c6619f5ecb0208c2ece6bdd717d8f270db83b0750923e8099",
+    "sha256": "4bbcb7cb86b4d59b67478e4350f5d954f9f0e6360422abe698209a0249628673",
+    "status": "DRAFT_CREATED"
+  },
+  "earliest_intrusion": null,
+  "garbage": {
+    "model": "llama3.2:3b",
+    "punchline": "The clerk's efficiency was matched only by his ability to lose anything that wasn't a pen.",
+    "sha256": "af52ce262c3b7da562f0e8fb43633e76d2806beee2a8030a1c1cef0839ae1de1",
+    "status": "DRAFT_CREATED",
+    "title": "The Lost Request"
+  },
+  "proven_exfiltration": null,
+  "publication_scope": "UNSIGNED_EDITORIAL_TRANSPORT_ONLY",
+  "run_id": "20261228T234300160318Z",
+  "schema": "cw-press-public-receipt-v1",
+  "source": {
+    "days_to_announcement": 13,
+    "excerpt": "On December 15, the department identified potential unauthorized access to the administrative area of the public website.",
+    "sha256": "092d0fb0cebfcfb99506dcf8ae1b52fb92fde8dceb6cc60e365e90542eede609",
+    "url": "https://www.revenue.state.mn.us/press-release/2026-12-28/minnesota-department-revenue-discovers-unauthorized-access-public-website"
+  }
+}
