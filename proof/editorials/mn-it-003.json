@@ -1,0 +1,113 @@
+{
+  "schema": "CW_EDITORIAL_PROOF_V1",
+  "case": "mn-it-003",
+  "authority": false,
+  "evidence_status": "UNSIGNED_HOLD",
+  "created_at": "2026-12-29T00:14:51.400080+00:00",
+  "purpose": "Source-bounded editorial and labeled fictional satire; no judicial finding or source authenticity certification.",
+  "unknowns": {
+    "earliest_intrusion": null,
+    "proven_exfiltration": null,
+    "actual_losses": null,
+    "hosting_vendor": null,
+    "revenue_work_order_value": null,
+    "swift_actual_payments": null,
+    "notification_decision_authority": null,
+    "subcontractors": null,
+    "data_jurisdiction": null,
+    "incident_cause": null
+  },
+  "calculations": {
+    "detection_to_public_announcement_days": 13,
+    "azure_support_omitted_fy2023_approx_usd": 37000,
+    "azure_support_omitted_fy2024_approx_usd": 349000,
+    "azure_support_reporting_omission_approx_usd": 386000,
+    "omission_is_not_proven_loss": true
+  },
+  "source_captures": {
+    "revenue": {
+      "url": "https://www.revenue.state.mn.us/press-release/2026-12-28/minnesota-department-revenue-discovers-unauthorized-access-public-website",
+      "sha256": "d21be95e23adbf3dd7572ac7fa947f8d7fe78aed8f5aa952d2ca86a1e23fbe02",
+      "bytes": 58374,
+      "capture": "FETCHED"
+    },
+    "vendor": {
+      "url": "https://electriccitizen.com/our-work/department-of-revenue",
+      "sha256": "a6431ee5f7d2399acbae9b3266a3023f4aeed75f42170b6580822ec867d07100",
+      "bytes": 82652,
+      "capture": "FETCHED"
+    },
+    "manual": {
+      "url": "https://mn.gov/admin/assets/Professional%20Technical%20Contract%20Manual_tcm36-523860.pdf",
+      "sha256": "da6b2db2fba14f2b54fea514eba5807cc7e941fe5460896271b7c1d5b5406061",
+      "bytes": 1028364,
+      "capture": "FETCHED"
+    },
+    "ui_audit": {
+      "url": "https://www.auditor.leg.state.mn.us/fad/pdf/fad2402.pdf",
+      "sha256": "b19d1f57e849441ffa5430a6ffa2b2582fc66cc600992f5ec8e434f62f1e9b36",
+      "bytes": 2429448,
+      "capture": "FETCHED"
+    },
+    "warehouse_audit": {
+      "url": "https://www.auditor.leg.state.mn.us/fad/pdf/fad2406.pdf",
+      "sha256": "24f8581c34a23dc654a8488ec50e5da757a88649ca5a66f879f0e2da8504c5ad",
+      "bytes": 2116011,
+      "capture": "FETCHED"
+    },
+    "cloud_audit": {
+      "url": "https://www.auditor.leg.state.mn.us/fad/pdf/fad2604.pdf",
+      "sha256": null,
+      "capture": "HOLD",
+      "reason": "curl: (22) The requested URL returned error: 503\n"
+    },
+    "law": {
+      "url": "https://www.revisor.mn.gov/statutes/2026/cite/13.055",
+      "sha256": "286b405e92156247cf3965584c7198c681d362dbbeca14d2bdddd4ce00a30c88",
+      "bytes": 70750,
+      "capture": "FETCHED"
+    },
+    "checkbook": {
+      "url": "https://dnr.mn.gov/mmb/transparency-mn/",
+      "sha256": null,
+      "capture": "HOLD",
+      "reason": "curl: (22) The requested URL returned error: 503\n"
+    },
+    "portfolio": {
+      "url": "https://www.lrl.mn.gov/docs/2024/mandated/240078.pdf",
+      "sha256": "d004b77be4c4cb5df29db93ddedd31fca2ea00d76d1a4a49f3fdee7ddff632dd",
+      "bytes": 2381575,
+      "capture": "FETCHED"
+    },
+    "cloud_audit_archive": {
+      "url": "https://www.lrl.mn.gov/docs/2026/other/260586.pdf",
+      "sha256": "4fbce46e7dd5b5d54cb245c46460ef38e7cac52952716dfc1e8153243e3de189",
+      "bytes": 2261505,
+      "capture": "FETCHED"
+    },
+    "checkbook_official": {
+      "url": "https://mn.gov/mmb/transparency-mn/",
+      "sha256": "6243443ba518b18ee21f4db9df43cf0b6025bb65905c11f21f675fc6b75eacfc",
+      "bytes": 247660,
+      "capture": "FETCHED"
+    }
+  },
+  "prior_run": {
+    "id": "20261228T234300160318Z",
+    "receipt_sha256": "b3b1531755a00fecbc4248f479bf4424b619fda84b26a005a2f4bcdd1d0649a8"
+  },
+  "pages": [
+    {
+      "lane": "BLACK_BAR",
+      "source_path": "site/editorials/mn-it-003.html",
+      "public_path": "/investigations/mn-it-003/",
+      "sha256": "544874c26cc8f8822cfd7db0020e88a354b789c7ee3864be6e24f5bb568ea0a0"
+    },
+    {
+      "lane": "GARBAGE",
+      "source_path": "site/editorials/mn-it-003-satire.html",
+      "public_path": "/garbage/mn-it-003/",
+      "sha256": "db2dcf0f822ac8064a1912c85c99b0a10a3c96560f86b927a8bb6e289a2276d8"
+    }
+  ]
+}

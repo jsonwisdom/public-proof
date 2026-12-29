@@ -2,6 +2,6 @@
   "schema": "cw-site-proof-v0.1",
   "source_path": "site/blackbarpress/index.html",
   "public_path": "/",
-  "source_sha256": "fbc14bfc7b62e8ac6a36252951cd732a318d1334da7e46717a59b5252fa75ff7",
+  "source_sha256": "3cd0b892946d5bab73e0930d0d30dd6d570782732ff4123d7baedc0de22e4de9",
   "witness_signature": null
 }

@@ -8,6 +8,7 @@ import json
 import os
 from pathlib import Path
 import shutil
+import re
 import sys
 import time
 import urllib.error
@@ -74,6 +75,47 @@ def merkle_receipt(docs):
             "canonicalization":"Python json.dumps(sort_keys=True,ensure_ascii=False,separators,allow_nan=False) UTF-8",
             "purpose":"Integrity commitment only; no source authenticity or wrongdoing finding"}
 
+def build_editorials(root, out):
+    """Publish pinned editorial bytes, without promoting unresolved facts."""
+    for receipt in sorted((root / "proof/editorials").glob("*.json")):
+        slug = receipt.stem
+        spec = json.loads(receipt.read_text(encoding="utf-8"))
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug):
+            fail("Invalid editorial slug")
+        if (spec.get("schema"), spec.get("case"), spec.get("authority"), spec.get("evidence_status")) != ("CW_EDITORIAL_PROOF_V1", slug, False, "UNSIGNED_HOLD"):
+            fail("Invalid editorial manifest")
+        unknowns = spec.get("unknowns")
+        required = {"earliest_intrusion", "proven_exfiltration", "actual_losses", "hosting_vendor", "revenue_work_order_value", "swift_actual_payments", "notification_decision_authority", "subcontractors", "data_jurisdiction", "incident_cause"}
+        if not isinstance(unknowns, dict) or not required.issubset(unknowns) or any(v is not None for v in unknowns.values()):
+            fail("Editorial NULL register changed")
+        routes = {"BLACK_BAR": ("investigations", ""), "GARBAGE": ("garbage", "-satire")}
+        seen = set()
+        for page in spec["pages"]:
+            lane = page["lane"]
+            if lane not in routes or lane in seen:
+                fail("Editorial lane mismatch")
+            seen.add(lane)
+            route, suffix = routes[lane]
+            source_path = f"site/editorials/{slug}{suffix}.html"
+            public_path = f"/{route}/{slug}/"
+            if page["source_path"] != source_path or page["public_path"] != public_path:
+                fail("Editorial path mismatch")
+            source = root / source_path
+            data = source.read_bytes()
+            if sha(data) != page["sha256"]:
+                fail("Editorial SHA-256 mismatch: " + source_path)
+            dest = out / public_path.lstrip("/") / "index.html"
+            if dest.exists():
+                fail("Editorial route collision")
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(data)
+        if seen != set(routes):
+            fail("Editorial lanes incomplete")
+        dest = out / "proof/editorials" / receipt.name
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(receipt, dest)
+        print("EDITORIALS_BUILD_PASS", slug, len(seen), sha(receipt.read_bytes()))
+
 def build():
     docs = verified_sources()
     if OUT.exists():
@@ -114,6 +156,7 @@ def build():
     (OUT / "proof/merkle-preview.json").write_bytes(canonical(receipt) + b"\n")
     from cw_press_publish import build_press_runs
     build_press_runs(ROOT, OUT)
+    build_editorials(ROOT, OUT)
     print("CI_FIRST_BUILD_PASS",receipt["root_sha256"],"unsigned; evidence HOLD")
     return docs
 
