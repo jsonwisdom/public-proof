@@ -116,6 +116,37 @@ def build_editorials(root, out):
         shutil.copyfile(receipt, dest)
         print("EDITORIALS_BUILD_PASS", slug, len(seen), sha(receipt.read_bytes()))
 
+
+def build_editorial_index(root,out):
+    import html
+    from html.parser import HTMLParser
+
+    class Title(HTMLParser):
+        active=False
+        value=""
+        def handle_starttag(self,tag,attrs):
+            if tag=="title": self.active=True
+        def handle_endtag(self,tag):
+            if tag=="title": self.active=False
+        def handle_data(self,data):
+            if self.active: self.value+=data
+
+    groups={"BLACK_BAR":[],"GARBAGE":[]}
+    for f in sorted((root/"proof/editorials").glob("*.json")):
+        for page in json.loads(f.read_bytes())["pages"]:
+            t=Title()
+            t.feed((root/page["source_path"]).read_text(encoding="utf-8"))
+            groups[page["lane"]].append(
+                '<li><a href="'+html.escape(page["public_path"],quote=True)
+                +'">'+html.escape(t.value or f.stem)+'</a></li>')
+    for lane,route in [("BLACK_BAR","investigations"),("GARBAGE","garbage")]:
+        dest=out/route/"index.html"
+        if dest.exists(): fail("Index collision")
+        dest.parent.mkdir(parents=True,exist_ok=True)
+        dest.write_bytes(('<!doctype html><meta charset="utf-8">'
+            '<h1>'+lane.replace("_"," ")+'</h1><ul>'
+            +''.join(groups[lane])+'</ul>').encode())
+
 def build():
     docs = verified_sources()
     if OUT.exists():
@@ -157,6 +188,7 @@ def build():
     from cw_press_publish import build_press_runs
     build_press_runs(ROOT, OUT)
     build_editorials(ROOT, OUT)
+    build_editorial_index(ROOT, OUT)
     print("CI_FIRST_BUILD_PASS",receipt["root_sha256"],"unsigned; evidence HOLD")
     return docs
 
