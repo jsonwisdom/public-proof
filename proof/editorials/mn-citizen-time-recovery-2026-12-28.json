@@ -1,0 +1,32 @@
+{
+  "schema": "CW_EDITORIAL_PROOF_V1",
+  "case": "mn-citizen-time-recovery-2026-12-28",
+  "authority": false,
+  "evidence_status": "UNSIGNED_HOLD",
+  "unknowns": {
+    "earliest_intrusion": null,
+    "proven_exfiltration": null,
+    "actual_losses": null,
+    "hosting_vendor": null,
+    "revenue_work_order_value": null,
+    "swift_actual_payments": null,
+    "notification_decision_authority": null,
+    "subcontractors": null,
+    "data_jurisdiction": null,
+    "incident_cause": null
+  },
+  "pages": [
+    {
+      "lane": "BLACK_BAR",
+      "source_path": "site/editorials/mn-citizen-time-recovery-2026-12-28.html",
+      "public_path": "/investigations/mn-citizen-time-recovery-2026-12-28/",
+      "sha256": "0e078059749e007db3ca63c8a676362ecce843fd759a1b1bddf0c03f5aae8ab2"
+    },
+    {
+      "lane": "GARBAGE",
+      "source_path": "site/editorials/mn-citizen-time-recovery-2026-12-28-satire.html",
+      "public_path": "/garbage/mn-citizen-time-recovery-2026-12-28/",
+      "sha256": "41853c72399eb3117588562590f0651bce31354fc0884597e691a36df6913499"
+    }
+  ]
+}
