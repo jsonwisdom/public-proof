@@ -1,0 +1,128 @@
+{
+  "schema": "CW_EDITORIAL_PROOF_V1",
+  "case": "the-bullion-ward",
+  "authority": false,
+  "evidence_status": "UNSIGNED_HOLD",
+  "unknowns": {
+    "earliest_intrusion": null,
+    "proven_exfiltration": null,
+    "actual_losses": null,
+    "hosting_vendor": null,
+    "revenue_work_order_value": null,
+    "swift_actual_payments": null,
+    "notification_decision_authority": null,
+    "subcontractors": null,
+    "data_jurisdiction": null,
+    "incident_cause": null,
+    "change_authority": null,
+    "producer_effect_AUD": null,
+    "amount_missing": null
+  },
+  "pages": [
+    {
+      "lane": "BLACK_BAR",
+      "source_path": "site/editorials/the-bullion-ward.html",
+      "public_path": "/investigations/the-bullion-ward/",
+      "sha256": "2ada64ace85e113c9206e142717aaade20d47e9853a55eff48d7acdabbf87a2c"
+    },
+    {
+      "lane": "GARBAGE",
+      "source_path": "site/editorials/the-bullion-ward-satire.html",
+      "public_path": "/garbage/the-bullion-ward/",
+      "sha256": "cc4cbb6aa84f5ea6ac07f2b2bc533ffe7b93139d275d4b5b6b18b66b12231090"
+    }
+  ],
+  "purpose": "Editorial source notes and satire. The other inherited null fields belong to the site template.",
+  "issue_date": "2026-12-30",
+  "article_sha256": "c29e1f5238072d365f4b8b5f1451749efb216c5aa865244a1167052454bb5d7e",
+  "cover": {
+    "sha256": "a47fd728dca01aa69c29dc841101ecab766f1d4ae1e37b318f03f03728637cee",
+    "source_path": "site/editorials/the-bullion-ward-cover.jpg",
+    "format": "image/jpeg",
+    "original_png_sha256": "9e5d5cebbef36bd835335051dabab5ae64ab52c308ffaaee6f10596c78483b22"
+  },
+  "source_captures": {
+    "monthly_survey": {
+      "url": "https://www.rba.gov.au/statistics/xls/imf-monthly-survey-current.xlsx",
+      "bytes": 200886,
+      "sha256": "c31a0c4c8c565a7da89f42c1ca4c87bbd6e02172a6fb2228f4101f8cdad686d0",
+      "capture": "FETCHED"
+    },
+    "audit_2025": {
+      "url": "https://www.rba.gov.au/statistics/gold-verification/2025/pdf/gold-verification-audit-report-07-2025.pdf",
+      "bytes": 1381909,
+      "sha256": "678c8e87c3a53389683df38111e69748a1f9b283ba52ffc546078b3e8576e397",
+      "capture": "FETCHED"
+    },
+    "audit_2022": {
+      "url": "https://www.rba.gov.au/statistics/gold-verification/2022/pdf/gold-verification-audit-report-06-2022.pdf",
+      "bytes": 224986,
+      "sha256": "940d8d33c0e2de3dfee956708efa5e67eea79433ee91c808fd23e11ff9cb08e1",
+      "capture": "FETCHED"
+    },
+    "rba_2025_part_2": {
+      "url": "https://www.rba.gov.au/publications/annual-reports/rba/2025/pdf/rba-annual-report-2025-part-2.pdf",
+      "bytes": 2599274,
+      "sha256": "c5006a9d2719678ce7977e53d3efba72f775d0ad1e038df850eec68aeb24aa33",
+      "capture": "FETCHED"
+    },
+    "rba_1999_box_b": {
+      "url": "https://www.rba.gov.au/publications/smp/1999/nov/pdf/box-b.pdf",
+      "bytes": 54386,
+      "sha256": "35075a3b4add9a58715eb4d2a01a1791cb8f78bfa2add047e11a488a23628a66",
+      "capture": "FETCHED"
+    },
+    "rba_2025_part_4": {
+      "url": "https://www.rba.gov.au/publications/annual-reports/rba/2025/pdf/rba-annual-report-2025-part-4.pdf",
+      "bytes": 617102,
+      "sha256": "c6ce5912eb9085a055c0e79800a740cdecc91f61023f238956763e07bf67ecaf",
+      "capture": "FETCHED"
+    }
+  },
+  "web_records": {
+    "rba_written_response_reproduced_by_rennicks_office": "https://gerardrennick.com.au/qon-170-17-11-2022-reserve-bank-of-australia/",
+    "february_2024_hearing_excerpt_on_rennicks_site": "https://gerardrennick.com.au/the-rba-is-engaging-in-manipulation-of-gold-prices/",
+    "book_transfers": "https://www.bankofengland.co.uk/bank-insights/2026/banking-services-for-central-bank-customers",
+    "reporting_and_custody": "https://www.rba.gov.au/qa/gold-holding.html",
+    "reserve_sale": "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html",
+    "greenspan": "https://www.federalreserve.gov/boarddocs/testimony/1998/19980724.htm"
+  },
+  "london_audits": [
+    {
+      "report": "2022-06",
+      "holdings_date": "2022-04-11",
+      "bars": 5264,
+      "inspected": 460,
+      "notified_before_visit": 450,
+      "selected_on_arrival": 10,
+      "weighed_from_advance_list": 50,
+      "weighed_from_arrival_group": 10,
+      "ultrasound_count_reported": null,
+      "discrepancies_reported_in_sample": 0
+    },
+    {
+      "report": "2025-07",
+      "holdings_date": "2025-02-02",
+      "bars": 6372,
+      "inspected": 460,
+      "notified_before_visit": 450,
+      "selected_on_arrival": 10,
+      "weighed_from_advance_list": 60,
+      "weighed_from_arrival_group": 0,
+      "ultrasound_from_advance_list": 60,
+      "ultrasound_from_arrival_group": 0,
+      "discrepancies_reported_in_sample": 0,
+      "appendix_A_sum": {
+        "refiner_rows": 77,
+        "bar_counts": [
+          6372,
+          460
+        ],
+        "order": [
+          "held",
+          "inspected"
+        ]
+      }
+    }
+  ]
+}
