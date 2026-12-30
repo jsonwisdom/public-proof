@@ -1,0 +1,20 @@
+{
+  "schema": "CW-CONTINUITY-v1",
+  "authority": false,
+  "final_authority": "Jason Wisdom",
+  "girls_first": true,
+  "joy_required": true,
+  "public_pii": false,
+  "approved_family_assets": null,
+  "lanes": [
+    "Black Bar Press",
+    "Garbage Press",
+    "JaySpace",
+    "JoySpace",
+    "TriggerDeck",
+    "National Archives"
+  ],
+  "national_archives": null,
+  "editorial_approval": "HOLD",
+  "hex64": "^[0-9a-f]{64}$"
+}
