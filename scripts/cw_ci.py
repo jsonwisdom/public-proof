@@ -116,6 +116,29 @@ def build_editorials(root, out):
         shutil.copyfile(receipt, dest)
         print("EDITORIALS_BUILD_PASS", slug, len(seen), sha(receipt.read_bytes()))
 
+        # A share page is optional and must have its own pin for this editorial.
+        share = root / "proof/shares" / receipt.name
+        if share.is_file():
+            info = json.loads(share.read_bytes())
+            path = f"site/blackbarpress/share/{slug}.html"
+            route = f"/share/{slug}/"
+            if (info.get("case") != slug or info.get("source_path") != path
+                    or info.get("public_path") != route or info.get("authority") is not False
+                    or info.get("evidence_status") != "UNSIGNED_HOLD"):
+                fail("Invalid share receipt: " + slug)
+            body = (root / path).read_bytes()
+            if sha(body) != info.get("sha256"):
+                fail("Share SHA-256 mismatch: " + slug)
+            page_out = out / "share" / slug / "index.html"
+            proof_out = out / "proof/shares" / receipt.name
+            if page_out.exists() or proof_out.exists():
+                fail("Share route collision: " + slug)
+            page_out.parent.mkdir(parents=True, exist_ok=True)
+            proof_out.parent.mkdir(parents=True, exist_ok=True)
+            page_out.write_bytes(body)
+            shutil.copyfile(share, proof_out)
+            print("SHARE_BUILD_PASS", route, sha(body))
+
 
 def build_editorial_index(root,out):
     import html

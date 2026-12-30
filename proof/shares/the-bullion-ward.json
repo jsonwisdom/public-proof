@@ -1,0 +1,21 @@
+{
+  "case": "the-bullion-ward",
+  "source_path": "site/blackbarpress/share/the-bullion-ward.html",
+  "public_path": "/share/the-bullion-ward/",
+  "sha256": "20c74722cecbab4acf7fd955071dfa893b5f3994c809b91ff26d2da02836c8d0",
+  "authority": false,
+  "evidence_status": "UNSIGNED_HOLD",
+  "purpose": "Copy-ready text for The Bullion Ward. No social platform submission.",
+  "posts": [
+    {
+      "characters": 2500,
+      "article": "https://press.jsonwisdom.com/garbage/the-bullion-ward/",
+      "sha256": "7c1a135bc7e33deae3876641098c7da66c5fa5c05cd5b61733aec5b5278256e8"
+    },
+    {
+      "characters": 2500,
+      "article": "https://press.jsonwisdom.com/investigations/the-bullion-ward/",
+      "sha256": "86f47cbf9fb6c85c3299e8311ad9e9173f6a78ac1d52700f70ec946c9d15a61c"
+    }
+  ]
+}
