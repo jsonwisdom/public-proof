@@ -170,7 +170,30 @@ def build_editorial_index(root,out):
             '<h1>'+lane.replace("_"," ")+'</h1><ul>'
             +''.join(groups[lane])+'</ul>').encode())
 
+
+def continuity_gate(policy, homepage, digest):
+    if policy.get("girls_first") is not True or policy.get("joy_required") is not True:
+        fail("Girls First / JOY required")
+    if policy.get("public_pii") is not False or policy.get("authority") is not False:
+        fail("Privacy / authority violation")
+    if policy.get("hex64") != "^[0-9a-f]{64}$" or not re.fullmatch(r"[0-9a-f]{64}", digest):
+        fail("Invalid HEX64")
+    if 'href="/press-runs/"' not in homepage:
+        fail("Archive route missing")
+
+def verify_continuity():
+    policy = json.loads((ROOT / "proof/continuity.json").read_bytes())
+    spec = json.loads((ROOT / "proof/site.json").read_bytes())
+    homepage = (ROOT / spec["source_path"]).read_bytes()
+    continuity_gate(policy, homepage.decode("utf-8"), spec["source_sha256"])
+    if sha(homepage) != spec["source_sha256"]:
+        fail("Homepage checksum mismatch")
+    if policy.get("approved_family_assets") is not None:
+        fail("Family asset approval verification not configured")
+    print("CONTINUITY_GATE_PASS; family assets HOLD")
+
 def build():
+    verify_continuity()
     docs = verified_sources()
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -243,6 +266,7 @@ def verify_live():
     return results
 
 def selftest():
+    verify_continuity()
     assert sha(b"abc") == "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
     assert canonical({"z":1,"a":2}) == b'{"a":2,"z":1}'
     assert hashlib.sha256(PREFIX + canonical({"state":"NY"})).digest() != hashlib.sha256(PREFIX + canonical({"state":"MN"})).digest()
