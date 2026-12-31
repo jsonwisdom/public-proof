@@ -1,0 +1,142 @@
+{
+  "schema": "CW_EDITORIAL_PROOF_V1",
+  "case": "nyc-mayor-office-procurement-2026-12-31",
+  "authority": false,
+  "evidence_status": "UNSIGNED_HOLD",
+  "unknowns": {
+    "earliest_intrusion": null,
+    "proven_exfiltration": null,
+    "actual_losses": null,
+    "hosting_vendor": null,
+    "revenue_work_order_value": null,
+    "swift_actual_payments": null,
+    "notification_decision_authority": null,
+    "subcontractors": null,
+    "data_jurisdiction": null,
+    "incident_cause": null,
+    "actual_recoveries": null,
+    "initial_public_posting_date": null,
+    "filing_timeliness": null,
+    "affirmative_implementation": null,
+    "individual_determination_letters": null,
+    "original_transaction_records": null,
+    "current_corrective_action_verification": null,
+    "individual_wrongdoing": null
+  },
+  "pages": [
+    {
+      "lane": "BLACK_BAR",
+      "source_path": "site/editorials/nyc-mayor-office-procurement-2026-12-31.html",
+      "public_path": "/investigations/nyc-mayor-office-procurement-2026-12-31/",
+      "sha256": "9ab46f45a1a3581843626df072aed85cb96c48584e9878c5f143615a17f33919"
+    },
+    {
+      "lane": "GARBAGE",
+      "source_path": "site/editorials/nyc-mayor-office-procurement-2026-12-31-satire.html",
+      "public_path": "/garbage/nyc-mayor-office-procurement-2026-12-31/",
+      "sha256": "8aea6d9e4cd2993848b809102ddf70ff97566995375b852898716d788b03c5c9"
+    }
+  ],
+  "sources": [
+    {
+      "id": "FP24-078S",
+      "url": "https://comptroller.nyc.gov/wp-content/uploads/2024/10/FP24-078S.pdf",
+      "sha256": "b41c4e3577dda3c11cd0f922fda15a935fdbe52c4f503b6f3405b595e1527aed",
+      "bytes": 1109625,
+      "pages": 12,
+      "http": 200,
+      "retrieved_utc": "2026-12-31T15:49:26.984764+00:00"
+    },
+    {
+      "id": "SR24-072A",
+      "url": "https://comptroller.nyc.gov/wp-content/uploads/2025/06/SR24-072A.pdf",
+      "sha256": "f28a55e563f2bd0a04297929de9b6783713fd3233871d91122d1256edac56ed5",
+      "bytes": 2402437,
+      "pages": 23,
+      "http": 200,
+      "retrieved_utc": "2026-12-31T15:49:31.197766+00:00"
+    }
+  ],
+  "findings": [
+    {
+      "id": "FP24-078S",
+      "report_date": "2024-10-11",
+      "period": "CY2023",
+      "agency": "Mayor’s Office",
+      "criterion": "PPB Rule 2-12; Comptroller conditional delegation for Award Method 72",
+      "scope": "Nonprojectable sample",
+      "parents": 10,
+      "modifications": 10,
+      "certification_copy_missing": 20,
+      "parent_agreement_missing": 1,
+      "modification_determination_missing": 4,
+      "no_supporting_documents": 0,
+      "citywide_sample": 172,
+      "citywide_no_supporting_documents": 18,
+      "certified_vendor_sample": 172,
+      "source": {
+        "id": "FP24-078S",
+        "url": "https://comptroller.nyc.gov/wp-content/uploads/2024/10/FP24-078S.pdf",
+        "sha256": "b41c4e3577dda3c11cd0f922fda15a935fdbe52c4f503b6f3405b595e1527aed",
+        "bytes": 1109625,
+        "pages": 12,
+        "http": 200,
+        "retrieved_utc": "2026-12-31T15:49:26.984764+00:00"
+      },
+      "locator": "Report pp. 4–5, 7–9; agency response addendum",
+      "current_corrective_action_verification": null,
+      "actual_loss_usd": null,
+      "individual_wrongdoing": null,
+      "authority": false
+    },
+    {
+      "id": "SR24-072A",
+      "report_date": "2025-06",
+      "period": "2023-01-01 through 2024-10-23",
+      "agency": "Law Department; MOCS (system oversight)",
+      "scope": "Separate Mayoral agency contract sample; not the Mayor’s Office sample",
+      "sample": 50,
+      "review_over_four_weeks": 8,
+      "law_department_responsible_at_least": 3,
+      "cause_unresolved": 5,
+      "milestone_data_produced_at_audit": false,
+      "passport_glitch_resolved_at_audit": false,
+      "legal_deadline_established": false,
+      "source": {
+        "id": "SR24-072A",
+        "url": "https://comptroller.nyc.gov/wp-content/uploads/2025/06/SR24-072A.pdf",
+        "sha256": "f28a55e563f2bd0a04297929de9b6783713fd3233871d91122d1256edac56ed5",
+        "bytes": 2402437,
+        "pages": 23,
+        "http": 200,
+        "retrieved_utc": "2026-12-31T15:49:31.197766+00:00"
+      },
+      "locator": "Report pp. 2–3, 8–12",
+      "current_corrective_action_verification": null,
+      "actual_loss_usd": null,
+      "authority": false
+    }
+  ],
+  "voice_bulletin": {
+    "transcript": "Black Bar Press. New York City. A 2024 Comptroller audit documented incomplete procurement packages in the Mayor’s Office. In its twenty sampled records, certification copies were missing; one original contract agreement and four modification award determinations were also missing. All sampled vendors were certified. The finding concerns documentation controls, not a finding of fraud. A separate 2025 audit identified contract-review tracking deficiencies. Corrective action remains unverified. The question for City Hall: which controls have been repaired, and where are the dated receipts?",
+    "recording": null,
+    "external_dispatch": false
+  },
+  "fortress_reference": "Recovered 98-row baseline; newly constructed administrative adapter; exact named Mayor template not recovered",
+  "alms_green": false,
+  "witness": null,
+  "fortress_replay": {
+    "modules_verified": 5,
+    "parent_entries": 98,
+    "entries": 100,
+    "added": 2,
+    "duplicate_replay_added": 0,
+    "conflicting_mutation_rejected": true,
+    "unknowns_preserved": true,
+    "order_independent": true,
+    "inclusion_proofs": 100,
+    "manifest": "0x85e42a299575659daa4dc923e7b896652a45096dfc1f89e5b60055356828edb5",
+    "root": "0x13882b98086230f0ade0171094ed187123c65146386e00485c91fa8cc82e7c66",
+    "authority": false
+  }
+}
