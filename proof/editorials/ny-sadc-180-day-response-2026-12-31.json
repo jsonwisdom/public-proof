@@ -1,0 +1,68 @@
+{
+  "schema": "CW_EDITORIAL_PROOF_V1",
+  "case": "ny-sadc-180-day-response-2026-12-31",
+  "authority": false,
+  "evidence_status": "UNSIGNED_HOLD",
+  "unknowns": {
+    "earliest_intrusion": null,
+    "proven_exfiltration": null,
+    "actual_losses": null,
+    "hosting_vendor": null,
+    "revenue_work_order_value": null,
+    "swift_actual_payments": null,
+    "notification_decision_authority": null,
+    "subcontractors": null,
+    "data_jurisdiction": null,
+    "incident_cause": null,
+    "actual_recoveries": null,
+    "initial_public_posting_date": null,
+    "filing_timeliness": null,
+    "affirmative_implementation": null,
+    "individual_determination_letters": null,
+    "original_transaction_records": null
+  },
+  "pages": [
+    {
+      "lane": "BLACK_BAR",
+      "source_path": "site/editorials/ny-sadc-180-day-response-2026-12-31.html",
+      "public_path": "/investigations/ny-sadc-180-day-response-2026-12-31/",
+      "sha256": "2d9922d734cf1d56b4148839b73e6f3950a15cf9ffddcf9ee363d6ea0a2f924f"
+    },
+    {
+      "lane": "GARBAGE",
+      "source_path": "site/editorials/ny-sadc-180-day-response-2026-12-31-satire.html",
+      "public_path": "/garbage/ny-sadc-180-day-response-2026-12-31/",
+      "sha256": "cc3a3940bae09e6402d7ed017d35efc94b9e8b3a3f99081df0af0c90a9c9b181"
+    }
+  ],
+  "supersedes_unknown": {
+    "field": "separate_180_day_response_location",
+    "previous_state": "UNKNOWN",
+    "new_state": "RECOVERED",
+    "previous_checkpoint": "/audits/ny/AF_NYC_JOSHUA005_ACT4_PUBLIC_CHECKPOINT_2026-11-20.json",
+    "historical_records_unchanged": true
+  },
+  "source_capture": {
+    "url": "https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-23s21-response.pdf",
+    "bytes": 256064,
+    "sha256": "d3cee41d448b7d95783069e0bec4b206c767043e8f055de7e66b7dcbb8e4cd8c",
+    "pages": 7,
+    "document_date": "2026-11-16",
+    "retrieved_utc": "2026-12-31T15:31:47.855983+00:00",
+    "official_summary": "https://www.osc.ny.gov/state-agencies/audits/2026/02/06/medicaid-program-oversight-social-adult-day-care-programs"
+  },
+  "audit_period_scope": "NY State; includes NYC site observations; no citywide loss inferred",
+  "numeric": {
+    "questionable_encounters_reported_lower_bound_usd": 285000000,
+    "terminated_for_cause_reported_lower_bound_usd": 28600000,
+    "voided_encounters_reported_lower_bound_usd": 442000,
+    "referrals_reported_lower_bound": 90,
+    "referrals_period": "2021-2025",
+    "responses_present": 9,
+    "calendar_days_after_release": 283
+  },
+  "research_lane": "AF-NYC-JOSHUA-005",
+  "fortress_reference": "FORTRESS-50-NY; seat activation HOLD",
+  "alms_green": false,
+  "witness": null
+}
