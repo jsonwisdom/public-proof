@@ -1,0 +1,70 @@
+{
+  "schema": "CW_EDITORIAL_PROOF_V1",
+  "case": "human-first-civic-ai-2026-12-31",
+  "created_utc": "2026-12-31T15:11:53+00:00",
+  "authority": false,
+  "evidence_status": "UNSIGNED_HOLD",
+  "unknowns": {
+    "earliest_intrusion": null,
+    "proven_exfiltration": null,
+    "actual_losses": null,
+    "hosting_vendor": null,
+    "revenue_work_order_value": null,
+    "swift_actual_payments": null,
+    "notification_decision_authority": null,
+    "subcontractors": null,
+    "data_jurisdiction": null,
+    "incident_cause": null,
+    "physical_key_root_cause": null,
+    "capture_dismissal_mechanism": null,
+    "measured_human_time_saved": null,
+    "market_demand": null,
+    "deployment_parity": null
+  },
+  "pages": [
+    {
+      "lane": "BLACK_BAR",
+      "source_path": "site/editorials/human-first-civic-ai-2026-12-31.html",
+      "public_path": "/investigations/human-first-civic-ai-2026-12-31/",
+      "sha256": "0c9c1eaa5ad7349032d826bfcd5e6b57b2f99a42f0ea80eeb8ba1fa9443e45f1"
+    },
+    {
+      "lane": "GARBAGE",
+      "source_path": "site/editorials/human-first-civic-ai-2026-12-31-satire.html",
+      "public_path": "/garbage/human-first-civic-ai-2026-12-31/",
+      "sha256": "e2b647bcbfece9d3d13ef36f550220b4ae008382d2679ad42265486bd3b293a4"
+    }
+  ],
+  "sources": [
+    {
+      "label": "June 6: Saint Cloud civic pointer",
+      "url": "https://github.com/jsonwisdom/JOY/commit/535aaa824f2715eb722fe233a59bef919a243cea"
+    },
+    {
+      "label": "June 13: reusable Minnesota civic packet",
+      "url": "https://github.com/jsonwisdom/JOY/commit/06aa54df3cc5d20756a53eb7a9ce46f1a14c288e"
+    },
+    {
+      "label": "November 7: School of Wisdom student agency",
+      "url": "https://github.com/jsonwisdom/JOY/commit/92de32ab889e58073a9f6320609e0cc7a3534cde"
+    },
+    {
+      "label": "December 29: Citizen Time Recovery editorial and proof",
+      "url": "https://github.com/jsonwisdom/public-proof/commit/15c9d0bad57fa3ea3851e1aff0ab9a4914a4d05e"
+    },
+    {
+      "label": "Apple: physical security-key developer API",
+      "url": "https://developer.apple.com/documentation/authenticationservices/supporting-security-key-authentication-using-physical-keys"
+    },
+    {
+      "label": "Apple: Siri privacy terms",
+      "url": "https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/"
+    }
+  ],
+  "verification_scope": "Source and local production-builder byte integrity only. Live delivery parity, witness signature, physical-key root cause, and market demand remain unverified.",
+  "purpose": "Unsigned editorial transport. The ten inherited incident-specific NULLs are legacy schema fields, not allegations in this editorial.",
+  "draft_lineage": {
+    "html_sha256": "7187af60c4a6554e75c9195bdd0668831fb1676e7579b2a12bb3ae4dec6408dc",
+    "manifest_sha256": "cdc1655c7db916e0ccf0ad0608068490b7096c2dbe133ddbaa11a1a7598ae028"
+  }
+}
